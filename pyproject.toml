@@ -1,0 +1,12 @@
+[project]
+name = "comfyui-qaz-tools"
+version = "0.1.0"
+description = "Personal ComfyUI custom node toolkit — dynamic prompts, utilities, and more."
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/qazwsxedc121/comfyui-qaz-tools"
+
+[tool.comfy]
+PublisherId = "qazwsxedc121"
+DisplayName = "Qaz Tools"
